@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ATM Machine (With History)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h2>ATM Machine</h2>
+
+    <!-- Login Screen -->
+    <div id="login-screen">
+      <input id="account" placeholder="Account Number">
+      <input id="pin" type="password" placeholder="PIN">
+      <button id="loginBtn">Login</button>
+      <p id="login-msg" class="error"></p>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="menu-screen" class="hidden">
+      <p id="welcome"></p>
+      <button onclick="showBalance()">Check Balance</button>
+
+      <!-- Deposit Section -->
+      <h3>Deposit</h3>
+      <input id="deposit-amount" type="number" placeholder="Enter deposit amount">
+      <button onclick="deposit()">Deposit</button>
+
+      <!-- Withdraw Section -->
+      <h3>Withdraw</h3>
+      <input id="withdraw-amount" type="number" placeholder="Enter withdraw amount">
+      <button onclick="withdraw()">Withdraw</button>
+
+      <button class="logout" onclick="logout()">Logout</button>
+
+      <div id="output"></div>
+      <h3>Transaction History</h3>
+      <div id="history"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
